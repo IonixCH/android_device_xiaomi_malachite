@@ -13,4 +13,5 @@
   <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="mp" revision="lineage-24.0" />
   <project path="device/mediatek/sepolicy_vndr" name="android_device_mediatek_sepolicy_vndr" remote="mp" revision="lineage-24.0" />
   <project path="vendor/mediatek/ims" name="android_vendor_mediatek_ims" remote="mp" revision="lineage-24.0" />
+  <project path="hardware/dolby" name="android_hardware_dolby" remote="mp" revision="lineage-24.0" />
 </manifest>
