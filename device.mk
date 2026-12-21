@@ -89,8 +89,7 @@ PRODUCT_PACKAGES += \
 
 # Dolby: control app from hardware/dolby. The DAX vendor stack, its policy
 # and audio_effects.xml entries are in this tree and vendor/xiaomi/malachite.
-$(call inherit-product, hardware/dolby/dolby.mk)
-PRODUCT_PACKAGES := $(filter-out LunarisDolby,$(PRODUCT_PACKAGES))
+# $(call inherit-product, hardware/dolby/dolby.mk)
 
 # Stock's DAX tuning with the speaker tuned (configs/dolby/README.md). Headphone,
 # Bluetooth and other outputs stay stock, byte for byte.
